@@ -28,7 +28,7 @@ hasCJKLanguage = true
     icon = 'home'
 
 [sidebar]
-  avatar = 'https://github.com/6ef1c6c.png'
+  avatar = 'img/avatar.png'
 
 [[menu.social]]
   identifier = 'github'
@@ -38,3 +38,6 @@ hasCJKLanguage = true
   [menu.social.params]
     icon = 'brand-github'
     newTab = true
+
+[languages.zh]
+  title = 'Xiaoren'
