@@ -18,3 +18,11 @@ hasCJKLanguage = true
 
   [[search.includes]]
     kind = 'page'
+
+[[menu.main]]
+  identifier = 'home'
+  name = '首页'
+  url = '/'
+  weight = -100
+  [menu.main.params]
+    icon = 'home'
