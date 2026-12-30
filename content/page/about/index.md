@@ -1,7 +1,6 @@
 +++
 title = '关于'
 description = '关于本站'
-slug = 'about'
 date = 2026-12-30
 
 [menu.main]
