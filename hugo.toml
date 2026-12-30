@@ -1,0 +1,13 @@
+baseURL = 'https://6ef1c6c.github.io/'
+locale = 'zh-Hans-CN'
+title = '6ef1c6c'
+
+defaultContentLanguage = 'zh'
+hasCJKLanguage = true
+
+[pagination]
+  pagerSize = 10
+
+[module]
+  [[module.imports]]
+    path = 'github.com/CaiJimmy/hugo-theme-stack/v4'
