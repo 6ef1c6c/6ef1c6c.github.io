@@ -1,6 +1,6 @@
 baseURL = 'https://6ef1c6c.github.io/'
 locale = 'zh-Hans-CN'
-title = '6ef1c6c'
+title = 'Xiaoren'
 
 defaultContentLanguage = 'zh'
 hasCJKLanguage = true
@@ -26,3 +26,15 @@ hasCJKLanguage = true
   weight = -100
   [menu.main.params]
     icon = 'home'
+
+[sidebar]
+  avatar = 'https://github.com/6ef1c6c.png'
+
+[[menu.social]]
+  identifier = 'github'
+  name = 'GitHub'
+  url = 'https://github.com/6ef1c6c'
+  weight = 1
+  [menu.social.params]
+    icon = 'brand-github'
+    newTab = true
