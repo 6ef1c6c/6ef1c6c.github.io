@@ -5,6 +5,9 @@ title = 'Xiaoren'
 defaultContentLanguage = 'zh'
 hasCJKLanguage = true
 
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -16,6 +19,8 @@ hasCJKLanguage = true
 
 [params]
   mainSections = ["post"]
+  [params.search]
+    enable = true
 
 [params.sidebar]
   avatar = 'img/avatar.jpg'
