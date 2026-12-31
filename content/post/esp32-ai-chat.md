@@ -1,6 +1,6 @@
 ---
 title: "ESP32-AI-Chat"
-date: 2027-01-01
+date: 2026-12-31
 draft: false
 categories:
   - 我的项目
