@@ -1,7 +1,6 @@
 baseURL = 'https://6ef1c6c.github.io/'
 locale = 'zh-Hans-CN'
 title = 'Xiaoren'
-
 defaultContentLanguage = 'zh'
 hasCJKLanguage = true
 
@@ -18,13 +17,12 @@ hasCJKLanguage = true
     path = 'github.com/CaiJimmy/hugo-theme-stack/v4'
 
 [params]
-  mainSections = ["post"]
+  mainSections = ['post']
   [params.search]
     enable = true
-
-[params.sidebar]
-  avatar = 'img/avatar.jpg'
-  subtitle = '鹤鸣九皋声闻于天'
+  [params.sidebar]
+    avatar = 'img/avatar.jpg'
+    subtitle = '鹤鸣九皋声闻于天'
 
 [[menu.main]]
   name = '首页'

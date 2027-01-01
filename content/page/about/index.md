@@ -1,6 +1,6 @@
 +++
-title = "关于"
-date = "2026-12-30"
+title = '关于'
+date = '2026-12-30'
 
 [menu.main]
   weight = -90
@@ -20,4 +20,3 @@ date = "2026-12-30"
 
 WeChat:Xiaoren_unknown<br>
 邮箱:Xiaoren_6ef1c6c@outlook.com<br>
-
