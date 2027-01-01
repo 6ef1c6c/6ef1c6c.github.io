@@ -1,12 +1,12 @@
 <style>
 .article-content .highlight {
     position: relative;
-    width: 100%;
-    max-width: 100%;
     min-width: 0;
+    max-width: 100%;
     box-sizing: border-box;
-    padding-top: 42px !important;
+    padding: 42px 12px 12px !important;
     border-radius: 12px;
+    background: #f1f3f5 !important;
     overflow: hidden;
 }
 
@@ -17,36 +17,27 @@
     left: 18px;
     width: 48px;
     height: 12px;
-    background-image:
-        radial-gradient(circle, #ed6a5e 5px, transparent 5.5px),
-        radial-gradient(circle, #f4bf4f 5px, transparent 5.5px),
-        radial-gradient(circle, #61c454 5px, transparent 5.5px);
-    background-size: 12px 12px;
-    background-position: 0 0, 18px 0, 36px 0;
-    background-repeat: no-repeat;
+    background:
+        radial-gradient(circle, #ed6a5e 5px, transparent 5.5px) 0 0 / 12px 12px no-repeat,
+        radial-gradient(circle, #f4bf4f 5px, transparent 5.5px) 18px 0 / 12px 12px no-repeat,
+        radial-gradient(circle, #61c454 5px, transparent 5.5px) 36px 0 / 12px 12px no-repeat;
+}
+
+.article-content .highlight pre,
+.article-content .highlight .chroma,
+.article-content .highlight .lntd {
+    background: #f1f3f5 !important;
 }
 
 .article-content .highlight pre {
     max-width: 100%;
-    box-sizing: border-box;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    font-size: clamp(12px, 1.5vw, 15px);
-    line-height: 1.65;
+    font-size: clamp(12px, 1.2vw + 9px, 15px);
+    line-height: 1.7;
 }
 
 .article-content .highlight code {
     font-size: inherit;
-    line-height: inherit;
-}
-
-.article-content .highlight table {
-    max-width: 100%;
-}
-
-.article-content .highlight,
-.article-content .chroma {
-    min-width: 0;
-    max-width: 100%;
 }
 </style>

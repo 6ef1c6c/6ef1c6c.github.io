@@ -15,6 +15,7 @@ hasCJKLanguage = true
   [markup.highlight]
     lineNos = true
     lineNumbersInTable = true
+    style = 'github'
 
 [module]
   [[module.imports]]
