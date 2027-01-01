@@ -1,19 +1,36 @@
 <style>
+:root {
+    --code-bg: #f1f3f5;
+    --code-text: #24292f;
+    --code-line: #8c959f;
+}
+
+:root[data-scheme="dark"] {
+    --code-bg: #252830;
+    --code-text: #e6edf3;
+    --code-line: #8b949e;
+}
+
+/* 代码框 */
 .article-content .highlight {
     position: relative;
-    min-width: 0;
+    width: calc(100% - 24px);
     max-width: 100%;
+    min-width: 0;
     box-sizing: border-box;
-    padding: 42px 12px 12px !important;
+    margin: 1.5em auto !important;
+    padding: 40px 12px 12px !important;
     border-radius: 12px;
-    background: #f1f3f5 !important;
+    background: var(--code-bg) !important;
+    color: var(--code-text);
     overflow: hidden;
 }
 
+/* macOS 三色圆点 */
 .article-content .highlight::before {
     content: "";
     position: absolute;
-    top: 15px;
+    top: 14px;
     left: 18px;
     width: 48px;
     height: 12px;
@@ -21,23 +38,62 @@
         radial-gradient(circle, #ed6a5e 5px, transparent 5.5px) 0 0 / 12px 12px no-repeat,
         radial-gradient(circle, #f4bf4f 5px, transparent 5.5px) 18px 0 / 12px 12px no-repeat,
         radial-gradient(circle, #61c454 5px, transparent 5.5px) 36px 0 / 12px 12px no-repeat;
+    pointer-events: none;
 }
 
-.article-content .highlight pre,
+/* 统一代码区域背景 */
 .article-content .highlight .chroma,
+.article-content .highlight pre,
+.article-content .highlight table,
+.article-content .highlight tr,
+.article-content .highlight td,
+.article-content .highlight .lntable,
 .article-content .highlight .lntd {
-    background: #f1f3f5 !important;
+    background-color: var(--code-bg) !important;
 }
 
+/* 代码内容 */
 .article-content .highlight pre {
+    width: 100%;
     max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    color: var(--code-text);
     font-size: clamp(12px, 1.2vw + 9px, 15px);
     line-height: 1.7;
+    tab-size: 4;
 }
 
 .article-content .highlight code {
     font-size: inherit;
+    line-height: inherit;
+}
+
+/* 行号 */
+.article-content .highlight table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.article-content .highlight td {
+    padding: 0;
+    border: 0;
+    vertical-align: top;
+}
+
+.article-content .highlight .lnt,
+.article-content .highlight .ln {
+    color: var(--code-line) !important;
+    user-select: none;
+}
+
+/* 防止页面横向溢出 */
+.article-content .highlight,
+.article-content .chroma {
+    min-width: 0;
+    max-width: 100%;
 }
 </style>
